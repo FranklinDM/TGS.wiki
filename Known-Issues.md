@@ -19,3 +19,5 @@ When using AiOS in conjunction with Vertical Tabs and you placed the tabs at the
 
 ### Issues browser-side or of other extensions which affects The Good 'ol Sidebar
 * The TGS Toolbar and the sidebar are not themed by many Personas themes. This can't be fixed by TGS. The developers of the Personas themes had to define a background-color. Please have a look at [Bugzilla for more information](https://bugzilla.mozilla.org/show_bug.cgi?id=483972).
+
+* Most of the information here came from [AiOS' known issues page](http://firefox.exxile.net/aios/knownissues.php). *
