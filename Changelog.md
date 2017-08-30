@@ -6,7 +6,7 @@
 ### 1.0.1 (08.24.2017)
 * Fix #12: Use theme's icons for bookmarks and history buttons
 * Resolve #11: Change some links in about to point to our own
-* Disable other locales for the meantime since they're a pain to maintain (and we don't use any loc. platform atm)\
+* Disable other locales for the meantime since they're a pain to maintain (and we don't use any loc. platform atm)
 * Remove border from movable close button
 
 ### 1.0.0 (08.23.2017)
