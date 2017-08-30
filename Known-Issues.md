@@ -2,7 +2,7 @@ Please report bugs which are not listed here via the issue tracker. Thanks in ad
 
 ### Issues of All-in-One Sidebar
 * The shortcuts for Downloads, Add-ons, MultiPanel, Page Info, Page Source, and Error Console will not always work as expected depending on the cursor focus.
-* Bookmarks can't be open from the bookmarks panel if using the hebrew version of Firefox, if the sidebar is placed on the right side of the browser and if the option "Automatically Close Other Folders" is enabled.
+* Bookmarks can't be open from the bookmarks panel if using a Hebrew LP, if the sidebar is placed on the right side of the browser and if the option "Automatically Close Other Folders" is enabled.
 * Only on Mac OS X:
   * The Bookmarks and the History looks weird when opening in a window instead of the sidebar.
 
