@@ -1,6 +1,6 @@
-### 1.0.2 (no date yet)
+### 1.0.2 (08.30.2017)
 * Fix #16 - Set appInfo to main browser window
-  * This fixes os-specific selectors not getting applied to where they're supposed to
+  * This fixes selectors getting applied to where they're not even supposed to.
 * Fix #15 - When there's a new download, button opens a popup
 
 ### 1.0.1 (08.24.2017)
