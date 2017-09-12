@@ -1,3 +1,9 @@
+### 1.0.3 (current dev branch, not yet released)
+* Remove support topic option from help tab
+* Homepage and changelog links changed to wiki pages here
+* (**in-progress**) Implement customizable navigation toolbar for mini panel
+* Add option to either open links from multi panel to current tab or in sidebar (or in short terms, allow navigation inside sidebar)
+
 ### 1.0.2 (08.30.2017)
 * Fix #16 - Set appInfo to main browser window
   * This fixes selectors getting applied to where they're not even supposed to.
