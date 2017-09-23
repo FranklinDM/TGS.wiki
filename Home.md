@@ -48,4 +48,5 @@ Following list shows you the default shortcut settings for english and german la
 |                  | fr                 | pl    | vi    |
 |                  | he-IL              | pt-BR | zh-CN |
 |                  | hr-HR              | pt-PT | zh-TW |
+
 If you would like to translate The Good 'ol Sidebar to your language and join the list of translators, feel free to fork this project and create the necessary directories and files for your language and send a pull request. If your language is in the list of inactive ones, create an issue in the tracker and I'll try my best to re-add it to the list of available locales. If I get greater demand for localization, I'll try to make a localization project either in CrowdIn or BabelZilla if time permits.
