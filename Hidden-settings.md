@@ -1,0 +1,63 @@
+The Good 'ol Sidebar includes a few hidden settings. Please use the MultiPanel or the about:config dialog to change these preferences. And please do this only if you know what you're doing.
+
+* extensions.aios.rightclick
+  * enable a right-click feature for toolbar buttons provided by AiOS
+  * type: boolean, values:
+    * true: right-click has the same function than Shift+Left-click on the button
+    * false: right-click open the context menu of the toolbar (default)
+
+* extensions.aios.changelog
+  * enable opening of the notification after an update of AiOS
+  * type: string, values:
+    * version number of AiOS: last shown notification, notification will open after next update
+    * 0: notification will not open after next update
+
+* extensions.aios.infotips
+  * enable informatively tooltips on toolbarbuttons provided by AiOS
+  * type: boolean, values:
+    * true: enable informatively tooltips, use default tooltips (default)
+    * false: disable informatively tooltips, don't use default tooltips
+    
+* extensions.aios.vbuttons
+  * enable vertical aligned menu buttons on the AiOS-Toolbar (a change requires two browser restarts)
+  * type: boolean, values:
+    * true: enable vertical aligned menu buttons (default)
+    * false: disable vertical aligned menu buttons
+    
+* extensions.aios.gen.switch.drag
+  * automatically opening the sidebar when dragging webcontent on the switch, this feature doesn't respect the delay setting for the switch
+  * type: boolean, values:
+    * true: open the sidebar when dragging webcontent on the switch (default)
+    * false: don't open the sidebar when dragging webcontent on the switch
+
+* extensions.aios.bm.layoutall
+  * enable the optimized sidebar layout of the Bookmarks panel in floating windows and in tabs
+  * type: boolean, values:
+    * true: enable the optimized sidebar layout
+    * false: disable the optimized sidebar layout (default)
+   
+* extensions.aios.hi.layoutall
+  * enable the optimized sidebar layout of the History panel in floating windows and in tabs
+  * type: boolean, values:
+    * true: enable the optimized sidebar layout
+    * false: disable the optimized sidebar layout (default)
+    
+* extensions.aios.dm.layoutall
+  * enable the optimized sidebar layout of the Downloads panel in floating windows and in tabs
+  * type: boolean, values:
+    * true: enable the optimized sidebar layout
+    * false: disable the optimized sidebar layout (default)
+    
+* extensions.aios.pi.layoutall
+  * enable the optimized sidebar layout of the Page Info panel in floating windows and in tabs
+  * type: boolean, values:
+    * true: enable the optimized sidebar layout
+    * false: disable the optimized sidebar layout (default)
+    
+* extensions.aios.co.layoutall
+  * enable the optimized sidebar layout of the Error Console in floating windows and in tabs
+  * type: boolean, values:
+    * true: enable the optimized sidebar layout
+    * false: disable the optimized sidebar layout (default)
+
+Most of the information here came from AiOS' Hidden settings page.
