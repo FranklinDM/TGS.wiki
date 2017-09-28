@@ -1,5 +1,6 @@
 The Good 'ol Sidebar includes a few hidden settings. Please use the MultiPanel or the about:config dialog to change these preferences. And please do this only if you know what you're doing.
 
+## General
 * extensions.aios.rightclick
   * enable a right-click feature for toolbar buttons provided by AiOS
   * type: boolean, values:
@@ -30,6 +31,13 @@ The Good 'ol Sidebar includes a few hidden settings. Please use the MultiPanel o
     * true: open the sidebar when dragging webcontent on the switch (default)
     * false: don't open the sidebar when dragging webcontent on the switch
 
+* extensions.aios.dm.observer
+  * change downloads indicator's command to either open sidebar panel or downloads window
+  * type: boolean, values:
+    * true: when something is downloaded, the downloads indicator will open a popup instead of a sidebar/window
+    * false: same behavior as the regular download button, will either open sidebar panel or downloads window on click (default)
+
+## Optimized layout
 * extensions.aios.bm.layoutall
   * enable the optimized sidebar layout of the Bookmarks panel in floating windows and in tabs
   * type: boolean, values:
@@ -56,6 +64,12 @@ The Good 'ol Sidebar includes a few hidden settings. Please use the MultiPanel o
     
 * extensions.aios.co.layoutall
   * enable the optimized sidebar layout of the Error Console in floating windows and in tabs
+  * type: boolean, values:
+    * true: enable the optimized sidebar layout
+    * false: disable the optimized sidebar layout (default)
+
+* extensions.aios.ks.layoutall
+  * enable the optimized sidebar layout of the Cookies panel in floating windows and in tabs
   * type: boolean, values:
     * true: enable the optimized sidebar layout
     * false: disable the optimized sidebar layout (default)
