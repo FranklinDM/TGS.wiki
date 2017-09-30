@@ -1,4 +1,4 @@
-Some customization hacks for the userChrome.css could be found here. You'll get additional answers in the support topic.
+Some customization hacks for the userChrome.css could be found here but you can instead use your favorite style manager such as Stylish for these. You'll get additional answers in the [support topic](https://forum.palemoon.org/viewtopic.php?f=46&t=16750).
 
 ## General
 ### How can I add/remove other buttons to/from the TGS toolbar?
@@ -106,22 +106,16 @@ I have to assume that your localstore.rdf/xulstore.json is broken if #1 and #2 d
     #bookmarksPanel button > label,
     #history-panel toolbarbutton > label,
     #history-panel button > label,
-    #downloadManager toolbarbutton > label,
-    #downloadManager button > label,
-    #downloadManager #cleanUpButton label,
-    #extensionsManager toolbarbutton > label,
-    #extensionsManager #commandBarBottom button > * > label,
+    #addons-page toolbarbutton > label,
+    #addons-page #commandBarBottom button > * > label,
     #webpanels-window toolbarbutton > label,
     #JSConsoleWindow toolbarbutton > label,
     #inforeload-button > label {
     	display: none !important;
     }
      
-    #downloadManager toolbarbutton > image,
-    #downloadManager button > image,
-    #downloadManager #cleanUpButton image,
-    #extensionsManager toolbarbutton > image,
-    #extensionsManager #commandBarBottom button image,
+    #addons-page toolbarbutton > image,
+    #addons-page #commandBarBottom button image,
     #JSConsoleWindow toolbarbutton > image {
     	margin: 0px !important;
     	padding: 0px !important;
@@ -139,6 +133,25 @@ I have to assume that your localstore.rdf/xulstore.json is broken if #1 and #2 d
     #aios-toolbar[orient="vertical"][iconsize="small"] toolbarbutton:not([type="menu-button"]):not([id="go-button"]):not([anonid="search-go-button"]){
        padding: 2px !important;
     }
+```
+
+### How can I remove the navigation buttons from the MultiPanel?
+```css
+    /* Remove navigation buttons from MultiPanel */
+    #mini-bar #back-button,
+    #mini-bar #forward-button,
+    #mini-bar #stop-button,
+    #mini-bar #reload-button {
+       display: none;
+    }
+```
+
+### How can I remove the command bar (search and clear list button) from the Downloads panel?
+```css
+   /* Remove command bar from Downloads panel */
+   #commandBar {
+       display: none;
+   }
 ```
 
 **Most of the information here came from AiOS' FAQ page.**
