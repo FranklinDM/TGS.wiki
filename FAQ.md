@@ -67,7 +67,7 @@ I have to assume that your localstore.rdf/xulstore.json is broken if #1 and #2 d
 ## Themes & Cosmetics
 ### How can I hide the labels of the “Tools” buttons in the bookmarks & history panel?
 * Please add the following code to your userChrome.css
-```
+```css
 /* hide labels of tools buttons in bookmarks & history panel */
     #bookmarksPanel #viewButton > label,
     #history-panel #viewButton > label {
@@ -80,7 +80,7 @@ I have to assume that your localstore.rdf/xulstore.json is broken if #1 and #2 d
 
 ### How can I hide the version numbers in the add-ons and themes panel?
 * Please add the following code to your userChrome.css
-```
+```css
     /* hide version numbers of add-ons */
     .addonVersion {
     	display: none !important;
@@ -89,7 +89,7 @@ I have to assume that your localstore.rdf/xulstore.json is broken if #1 and #2 d
 
 ### How can I hide the icons in the add-ons and downloads panel?
 * Please add the following code to your userChrome.css
-```
+```css
     /* hide icons of add-ons and downloads */
     .addonIcon,
     .downloadTypeIcon {
@@ -99,7 +99,7 @@ I have to assume that your localstore.rdf/xulstore.json is broken if #1 and #2 d
 
 ### How can I hide the labels from buttons in most sidebar panels?
 * Please add the following code to your userChrome.css
-```
+```css
     /* hide labels from buttons in most sidebars 
     (Downloads, Extensions, Themes, WebPanel, Error-Console, PageInfo) */
     #bookmarksPanel toolbarbutton > label,
@@ -130,7 +130,7 @@ I have to assume that your localstore.rdf/xulstore.json is broken if #1 and #2 d
 
 ### How can I get a smaller TGS-Toolbar?
 * Right-click on the TGS-Toolbar and choose Use Small Icons. If that's not enough add the following code to your userChrome.css
-```
+```css
     /* smaller TGS-Toolbar */
     #aios-toolbar {
        padding: 0px !important;
