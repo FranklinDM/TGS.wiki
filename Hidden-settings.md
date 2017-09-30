@@ -86,6 +86,4 @@ The Good 'ol Sidebar includes a **few hidden settings**. Please use the MultiPan
 * extensions.aios.gen.lwcolor
   * specify a different browser element color instead of the one given by the persona. extensions.aios.gen.lwbg needs to be **disabled** first for this to work.
   * type: string, values:
-    * a valid color (could be hex, rgba, rgb, or color name)
-
-Most of the information here came from AiOS' Hidden settings page.
+    * a valid color (could be hex, rgba, rgb, hsl, or color name)
