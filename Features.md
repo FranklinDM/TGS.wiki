@@ -42,9 +42,12 @@ An overview of the implemented features are listed here. If you have other ideas
   * Open a website in the sidebar, optional with Small Screen Rendering
   * Open different browser information in the sidebar
     * (about:config, about:plugins, about:support, about:cache, about:cache?device=disk, about:cache?device=memory, about:cache?device=offline, about:crashes, about:buildconfig, about:, about:robots, about:credits, about:license, about:mozilla)
+  * Navigate like a small browser inside a sidebar
 * Page Info
   * Layout optimized for the sidebar
 * Error Console
   * Layout optimized for the sidebar
   * Slim list
   * Highlight the different states (message, warning, error)
+* Cookies Manager
+  * Layout optimized for the sidebar
