@@ -87,3 +87,9 @@ The Good 'ol Sidebar includes a **few hidden settings**. Please use the MultiPan
   * specify a different browser element background instead of the one given by the persona. __extensions.aios.gen.lwbg__ needs to be **set to false** first for this to work.
   * type: string, values:
     * a valid background (could be hex, rgba, rgb, hsl, color name, gradient, image)
+
+* extensions.aios.lw.repeat
+  * enable repeating the persona's background image instead of just a plain color in the browser element. __extensions.aios.lw.defaultbg__ needs to be **set to true** first for this to work.
+  * type: boolean, values:
+    * true: repeat the persona's background image
+    * false: don't repeat the persona's background image (default)
