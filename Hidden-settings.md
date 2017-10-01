@@ -77,13 +77,13 @@ The Good 'ol Sidebar includes a **few hidden settings**. Please use the MultiPan
     * false: disable the optimized sidebar layout (default)
 
 ## Lightweight Themes (Personas)
-* extensions.aios.gen.lwbg
+* extensions.aios.lw.defaultbg
   * disable using the persona's background color on the browser element
   * type: boolean, values:
     * true: always use the persona's background color (default)
     * false: disable using the persona's background color (you will see half of the persona's image on the sidebar)
 
-* extensions.aios.gen.lwcolor
-  * specify a different browser element color instead of the one given by the persona. extensions.aios.gen.lwbg needs to be **disabled** first for this to work.
+* extensions.aios.lw.custombg
+  * specify a different browser element background instead of the one given by the persona. __extensions.aios.gen.lwbg__ needs to be **set to false** first for this to work.
   * type: string, values:
-    * a valid color (could be hex, rgba, rgb, hsl, or color name)
+    * a valid background (could be hex, rgba, rgb, hsl, color name, gradient, image)
