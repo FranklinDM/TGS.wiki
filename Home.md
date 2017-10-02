@@ -1,5 +1,5 @@
 ## Welcome!
-This is the wiki of TGS where you'd find information about the extension. Feel free to navigate by using the right sidebar. Do note that most of the pages here were initially retrieved from AiOS' website.
+This is the wiki of TGS where you'd find information about the extension. Feel free to navigate by using the right sidebar. Do note that most of the pages here were initially derived from AiOS' website.
 
 ## What is TGS?
 **The Good 'ol Sidebar (TGS)** is a **sidebar control** add-on for the Pale Moon web browser, inspired by Opera's. Click on the left edge of your browser window to open the sidebar and get easy access to all your panels. It lets you quickly switch between sidebar panels, view dialog windows such as **downloads, add-ons, and more in the sidebar**, or view websites in the sidebar. It includes a slide-out button and a toolbar, all of which can be extensively customized.
