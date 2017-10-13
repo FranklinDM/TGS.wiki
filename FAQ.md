@@ -154,4 +154,10 @@ I have to assume that your localstore.rdf/xulstore.json is broken if #1 and #2 d
    }
 ```
 
+### How can I make the transition of the height & width of the downloads icon in the list smooth (from small - big)
+```css
+   richlistitem .downloadTypeIcon {
+       transition: 500ms all;
+   }
+```
 **Most of the information here came from AiOS' FAQ page.**
