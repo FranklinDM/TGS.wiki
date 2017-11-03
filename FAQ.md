@@ -160,4 +160,16 @@ I have to assume that your localstore.rdf/xulstore.json is broken if #1 and #2 d
        transition: 500ms all;
    }
 ```
+
+### How can I make the icon of the downloads in the Downloads panel smaller?
+```css
+   /* Smaller icon when not selected */
+   richlistitem:not([selected=true]) .downloadTypeIcon {
+       width: 16px;
+       height: 16px;
+       min-width: 16px;
+       min-height: 16px;
+   }
+```
+
 **Most of the information here came from AiOS' FAQ page.**
