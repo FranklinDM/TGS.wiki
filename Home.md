@@ -11,11 +11,17 @@ This is the wiki of TGS where you'd find information about the extension. Feel f
 
 This extension is a fork of [All-in-One Sidebar](https://github.com/AddonLab/AiOS), an extension originally made for Mozilla Firefox, which is now discontinued.
 
+<details>
+  <summary><b>Some notes about the point of this extension</b></summary>
+
+***
 ## What it is and what it should remain
 The intention of TGS is to improve and enhance the sidebar handling and the related built-in features of Pale Moon itself. Not more and not less.
 
 ## What it is not and what it should not become
 TGS is not an extension for a lot of new sidebar panels like tab lists, notes, RSS reader, instant messenger, social bookmark services, browsing sessions and so on. But if you need help/tutorial on making sidebar panels, a page about that here in the wiki will be up when I have time to do it.
+***
+</details>
 
 ## Where to download?
 The Good 'ol Sidebar is available for download either at the [releases page](https://github.com/FranklinDM/TGS/releases) of this repository or by visiting its page at the [Pale Moon Add-ons site](https://addons.palemoon.org/addon/tgsidebar/) which in the other hand, provides updates via the Add-ons Manager.
