@@ -1,6 +1,6 @@
 The Good 'ol Sidebar includes a **few hidden settings**. Please use the MultiPanel or the about:config dialog to change these preferences.
 
-**Do this only if you know what you're doing.**
+**You should only continue if you know what you are doing.**
 
 ## General
 * extensions.aios.rightclick
@@ -29,6 +29,7 @@ The Good 'ol Sidebar includes a **few hidden settings**. Please use the MultiPan
     
 * extensions.aios.gen.switch.drag
   * automatically opening the sidebar when dragging webcontent on the switch, this feature doesn't respect the delay setting for the switch
+  * **_This is no longer hidden by v1.0.5_** and could be switched at the Options window, under General > Sidebar Switch > Behavior, the last option.
   * type: boolean, values:
     * true: open the sidebar when dragging webcontent on the switch (default)
     * false: don't open the sidebar when dragging webcontent on the switch
