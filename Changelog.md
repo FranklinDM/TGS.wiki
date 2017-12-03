@@ -1,5 +1,5 @@
 ### dev-build
-#### ([check development branch](https://github.com/FranklinDM/TGS/tree/development))
+#### ([check development branch](https://github.com/FranklinDM/TGS/commits/development))
 ***
 ## 1.0.4
 #### (10.01.2017)
