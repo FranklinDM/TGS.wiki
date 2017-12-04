@@ -12,7 +12,7 @@ The Good 'ol Sidebar includes a **few hidden settings**. Please use the MultiPan
 * extensions.aios.changelog
   * enable opening of the notification after an update of TGS
   * type: string, values:
-    * version number of AiOS: last shown notification, notification will open after next update
+    * version number of TGS: last shown notification, notification will open after next update
     * 0: notification will not open after next update
 
 * extensions.aios.infotips
