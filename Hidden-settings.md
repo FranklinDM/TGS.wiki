@@ -4,35 +4,35 @@ The Good 'ol Sidebar includes a **few hidden settings**. Please use the MultiPan
 
 ## General
 * extensions.aios.rightclick
-  * enable a right-click feature for toolbar buttons provided by AiOS
+  * enable a right-click feature for toolbar buttons provided by TGS
   * type: boolean, values:
     * true: right-click has the same function than Shift+Left-click on the button
     * false: right-click open the context menu of the toolbar (default)
 
 * extensions.aios.changelog
-  * enable opening of the notification after an update of AiOS
+  * enable opening of the notification after an update of TGS
   * type: string, values:
     * version number of AiOS: last shown notification, notification will open after next update
     * 0: notification will not open after next update
 
 * extensions.aios.infotips
-  * enable informatively tooltips on toolbarbuttons provided by AiOS
+  * enable informatively tooltips on toolbarbuttons provided by TGS
   * type: boolean, values:
     * true: enable informatively tooltips, use default tooltips (default)
     * false: disable informatively tooltips, don't use default tooltips
     
 * extensions.aios.vbuttons
-  * enable vertical aligned menu buttons on the AiOS-Toolbar (a change requires two browser restarts)
+  * enable vertical aligned menu buttons on the TGS Toolbar (a change requires two browser restarts)
   * type: boolean, values:
     * true: enable vertical aligned menu buttons (default)
     * false: disable vertical aligned menu buttons
     
 * extensions.aios.gen.switch.drag
-  * automatically opening the sidebar when dragging webcontent on the switch, this feature doesn't respect the delay setting for the switch
-  * **_This is no longer hidden by v1.0.5_** and could be switched at the Options window, under General > Sidebar Switch > Behavior, the last option.
+  * automatically opening the sidebar when dragging web content on the switch, this feature doesn't respect the delay setting for the switch
+  * **_This is no longer hidden in v1.0.5_** and could be switched at the Options window, under General > Sidebar Switch > Behavior, the last option which below it also includes an option to configure the delay (for this feature only).
   * type: boolean, values:
-    * true: open the sidebar when dragging webcontent on the switch (default)
-    * false: don't open the sidebar when dragging webcontent on the switch
+    * true: open the sidebar when dragging web content on the switch (default)
+    * false: don't open the sidebar when dragging web content on the switch
 
 * extensions.aios.dm.observer
   * change downloads indicator's command to either open sidebar panel or downloads window
