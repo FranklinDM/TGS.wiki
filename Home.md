@@ -16,10 +16,10 @@ This extension is a fork of [All-in-One Sidebar](https://github.com/AddonLab/AiO
 
 ***
 ## What it is and what it should remain
-The intention of TGS is to improve and enhance the sidebar handling and the related built-in features of Pale Moon itself. Not more and not less.
+The intention of TGS is to improve and enhance the sidebar handling and the related built-in features of Pale Moon itself. Nothing more, nothing less.
 
 ## What it is not and what it should not become
-TGS is not an extension for a lot of new sidebar panels like tab lists, notes, RSS reader, instant messenger, social bookmark services, browsing sessions and so on. But if you need help/tutorial on making sidebar panels, a page about that here in the wiki will be up when I have time to do it.
+TGS is not an extension for a lot of new sidebar panels like tab lists, notes, RSS reader, instant messenger, social bookmark services, browsing sessions and so on. But if you need help/tutorial on making sidebar panels, a page about that will be in this wiki if time permits.
 ***
 </details>
 
@@ -27,9 +27,9 @@ TGS is not an extension for a lot of new sidebar panels like tab lists, notes, R
 The Good 'ol Sidebar is available for download either at the [releases page](https://github.com/FranklinDM/TGS/releases) of this repository or by visiting its page at the [Pale Moon Add-ons site](https://addons.palemoon.org/addon/tgsidebar/) which in the other hand, provides updates via the Add-ons Manager.
 
 ## Keyboard shortcuts (default settings)
-All keyboard shortcuts are fully configurable. So it would be possible to prevent collisions with other extensions. Open the options dialog to configure the shortcuts, click the button "Shortcuts" and change them to your needs.
+All keyboard shortcuts are fully configurable to prevent conflicts with other extensions. Open the options dialog to configure the shortcuts, click the button "Shortcuts" and change them to your needs.
 
-Following list shows you the default shortcut settings for english and german language. Please note that they can vary depending upon language (the translators of this extension specifies the default settings). The actually settings can be seen in the options dialog, if you click the button"Shortcuts".
+The following list shows you the default shortcut settings using the English locale. Please note that they can vary depending upon language (the translators of this extension specifies the default settings).
 
 * F4 - toggle sidebar and associated elements
 * Ctrl+Shift+F4 - Open the options dialog
@@ -55,4 +55,4 @@ Following list shows you the default shortcut settings for english and german la
 |                  | he-IL              | pt-BR | zh-CN |
 |                  | hr-HR              | pt-PT | zh-TW |
 
-If you would like to translate The Good 'ol Sidebar to your language and join the list of translators, feel free to fork this project and create the necessary directories and files for your language and send a pull request. If your language is in the list of inactive ones, create an issue in the tracker and I'll try my best to re-add it to the list of available locales. If I get greater demand for localization, I'll try to make a localization project either in CrowdIn or BabelZilla if time permits.
+If you would like to translate The Good 'ol Sidebar to your language and join the list of translators, feel free to fork this project and create the necessary directories and files for your language and send a pull request. If your language is in the list of inactive ones, create an issue in the tracker and I'll try my best to re-add it to the list of available locales.
