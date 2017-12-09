@@ -2,7 +2,7 @@ An overview of the implemented features are listed here. If you have other ideas
 
 ### General
 * Open in the sidebar: Bookmarks, History, Downloads, Add-ons (Get Add-ons, Extensions, Themes and Plugins), Page Info, Error Console, and Cookies Manager
-* All-in-One Sidebar Toolbar: fully configurable ([FAQ #1](https://github.com/FranklinDM/TGS/wiki/FAQ#how-can-i-addremove-other-buttons-tofrom-the-tgs-toolbar)), different view modes ([FAQ #3](https://github.com/FranklinDM/TGS/wiki/FAQ#how-can-i-addremove-other-buttons-tofrom-the-tgs-toolbar)), placeable at different positions around the sidebar ([FAQ #4](https://github.com/FranklinDM/TGS/wiki/FAQ#how-can-i-addremove-other-buttons-tofrom-the-tgs-toolbar))
+* The Good 'ol Sidebar Toolbar: fully configurable ([FAQ #1](https://github.com/FranklinDM/TGS/wiki/FAQ#how-can-i-addremove-other-buttons-tofrom-the-tgs-toolbar)), different view modes ([FAQ #3](https://github.com/FranklinDM/TGS/wiki/FAQ#how-can-i-addremove-other-buttons-tofrom-the-tgs-toolbar)), placeable at different positions around the sidebar ([FAQ #4](https://github.com/FranklinDM/TGS/wiki/FAQ#how-can-i-addremove-other-buttons-tofrom-the-tgs-toolbar))
 * Automatically show/hide the sidebar without a click - with additional toolbar button (off by default)
 * Sidebar orientation left or right
 * Sidebar Switch to toggle the toolbar and the sidebar with only one click (with additional features for Ctrl+Left-click [middle-click] and Shift+Left-click)
