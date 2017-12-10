@@ -1,6 +1,11 @@
 ### dev-build
 #### ([check development branch](https://github.com/FranklinDM/TGS/commits/development))
 ***
+## 1.0.5.1
+#### (12.10.2017)
+* Minor: Small behavior change for invisible sidebar switch trigger
+  * See [issue #27](https://github.com/FranklinDM/TGS/issues/27#issuecomment-350508656).
+***
 ## 1.0.5
 #### (12.09.2017)
 **After 2 months, there goes a big update :dark_sunglasses:**
@@ -63,7 +68,6 @@
 * Ignore: Fix 'sideSrc' is null error
 * Ignore: Fix 'aiosVersionDotless' is undefined
 * Ignore: Exporting TGS prefs now shows TGS instead of AiOS
-
 ***
 ## 1.0.4
 #### (10.01.2017)
