@@ -35,6 +35,7 @@ The Good 'ol Sidebar includes a **few hidden settings**. Please use the MultiPan
     * false: don't open the sidebar when dragging web content on the switch
 
 * extensions.aios.dm.observer
+  * **_This is removed and no longer needed in v1.0.5 since we no longer use an observer to change the behavior of the downloads indicator_**
   * change downloads indicator's command to either open sidebar panel or downloads window
   * type: boolean, values:
     * true: when something is downloaded, the downloads indicator will open a popup instead of a sidebar/window
