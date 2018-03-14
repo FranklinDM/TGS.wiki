@@ -34,7 +34,7 @@ The following list shows you the default shortcut settings using the English loc
 * F4 - toggle sidebar and associated elements
 * Ctrl+Shift+F4 - Open the options dialog
 * Ctrl+Shift+A - Toggle Add-ons sidebar
-* Ctrl+Shift+P - Toggle Page Info sidebar
+* Ctrl+Shift+E - Toggle Page Info sidebar
 * Ctrl+Shift+M - Toggle Multi Panel sidebar
 * Ctrl+Shift+L - Toggle Cookies sidebar
 * Ctrl+Shift+Y - Open sidebar content in a new tab
