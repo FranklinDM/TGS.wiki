@@ -10,4 +10,4 @@ When using TGS in conjunction with [TabKit 2](http://addons.palemoon.org/addon/t
 When using TGS in conjunction with Vertical Tabs and you placed the tabs at the right side of the browser, the equivalent setting of TGS will work contrary (this also includes the invisible sidebar trigger). This happens due to the way Tab Kit inserts the `TabsToolbar` on the `browser` element and sets some attributes.
 
 ### Issues browser-side or of other extensions which affects The Good 'ol Sidebar
-* The TGS Toolbar and the sidebar are not themed by many Personas themes. This can't be fixed by TGS. The developers of the Personas themes had to define a background-color. You can define a custom background image, color, or make the persona background repeat by having a look at this post.
+* The TGS Toolbar and the sidebar are not themed by many Personas themes. This can't be fixed by TGS. The developers of the Personas themes had to define a background-color. You can define a custom background image, color, or make the persona background repeat by having a look at this [post](https://forum.palemoon.org/viewtopic.php?f=46&t=16750#p123549).
