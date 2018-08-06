@@ -1,5 +1,33 @@
 ### dev-build
 #### ([check development branch](https://github.com/FranklinDM/TGS/commits/development))
+
+***
+## 1.0.7
+#### (08.06.2018)
+* ### **This release is compatible with Pale Moon 28.**
+* Major: Wrap AiOS' functions into a module pattern
+* Major: Update the way we handle fullscreen switching
+  * The way this is done is patterned on the way Pale Moon's full screen component handles this event
+  * Mark sidebar header toolbar as 'fullscreen toolbar' in order for it to not be hidden when entering fullscreen
+  * Hide TGS toolbars & switch when entering DOM Fullscreen (they're unnecessary in that mode)
+* Minor: Don't hide sidebar switch when in fullscreen by default
+* Minor: remove advanced mode (and show them all by default)
+* Minor: Use -moz-box-ordinal-group instead of ugly RTL hack
+* Minor: Save switch/toolbar/sidebar states and restore them after customization
+* Minor: Scrap second pane search for Bookmarks/History
+* Minor: Improve compatibility with 2 Pane Bookmarks
+* Minor: Add option to reject click interactions on Sidebar Switch when it is invisible
+* Minor: Add option to remove/hide sidebar switch on some occasions
+* Ignore: Fix invalid variable error on mouse cursor variable (ISS)
+  * Small typo: hand should be default
+* Ignore: Changes to drag and drop functionality should apply on change
+* Ignore: Move sidebar switch tab into its own panel in Preferences/Options
+* Ignore: make background rules for TGS toggle button [invisible] important
+  * Changing --aios-switch-hovercolor variable still works
+* Ignore: Reduce duration of invisible SS highlight on hover
+  * It feels tooooo.. slow..
+* Ignore: Refactoring/changes under the hood
+
 ***
 ## 1.0.6
 #### (03.14.2018)
