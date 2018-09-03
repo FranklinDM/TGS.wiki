@@ -1,5 +1,5 @@
 ## Welcome!
-This is the wiki of TGS where you'd find information about the extension. Feel free to navigate by using the right sidebar. Do note that most of the pages here were initially derived from AiOS' website.
+This is the wiki of TGS where you'll find information about the extension. Feel free to navigate by using the right sidebar. Most of the pages here were initially derived from the website of AiOS.
 
 ## What is TGS?
 **The Good 'ol Sidebar (TGS)** is a **sidebar control** add-on for the Pale Moon web browser, inspired by Opera's. Click on the left edge of your browser window to open the sidebar and get easy access to all your panels. It lets you quickly switch between sidebar panels, view dialog windows such as **downloads, add-ons, and more in the sidebar**, or view websites in the sidebar. It includes a slide-out button and a toolbar, all of which can be extensively customized.
@@ -9,7 +9,7 @@ This is the wiki of TGS where you'd find information about the extension. Feel f
 - The options dialog gives you the **ability to configure many features, behaviors and the appearance** of The Good 'ol Sidebar.
 - Enjoy a **clear browser window**, more toolbar space and [much more](https://github.com/FranklinDM/TGS/wiki/Features)...
 
-This extension is a fork of [All-in-One Sidebar](https://github.com/AddonLab/AiOS), an extension originally made for Mozilla Firefox, which is now discontinued.
+This extension is a fork of the discontinued [All-in-One Sidebar](https://github.com/AddonLab/AiOS), an extension for the Mozilla Firefox browser.
 
 <details>
   <summary><b>Some notes about the point of this extension</b></summary>
@@ -24,7 +24,7 @@ TGS is not an extension for a lot of new sidebar panels like tab lists, notes, R
 </details>
 
 ## Where to download?
-The Good 'ol Sidebar is available for download either at the [releases page](https://github.com/FranklinDM/TGS/releases) of this repository or by visiting its page at the [Pale Moon Add-ons site](https://addons.palemoon.org/addon/tgsidebar/) which in the other hand, provides updates via the Add-ons Manager.
+The Good 'ol Sidebar is available for download at the [releases page](https://github.com/FranklinDM/TGS/releases) of this repository or at the [Pale Moon Add-ons site](https://addons.palemoon.org/addon/tgsidebar/). Downloading from APO is preferred because it provides updates via the Add-ons Manager.
 
 ## Keyboard shortcuts (default settings)
 All keyboard shortcuts are fully configurable to prevent conflicts with other extensions. Open the options dialog to configure the shortcuts, click the button "Shortcuts" and change them to your needs.
