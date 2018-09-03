@@ -4,10 +4,10 @@ The Good 'ol Sidebar includes a **few hidden settings**. You can use the MultiPa
 
 ## General
 * extensions.aios.rightclick
-  * enable a right-click feature for toolbar buttons provided by TGS
+  * enable the right-click feature for toolbar buttons provided by TGS
   * type: boolean, values:
     * true: right-click has the same function than Shift+Left-click on the button
-    * false: right-click open the context menu of the toolbar (default)
+    * false: right-click opens the context menu of the toolbar (default)
 
 * extensions.aios.changelog
   * enable opening of the notification after an update of TGS
@@ -16,11 +16,11 @@ The Good 'ol Sidebar includes a **few hidden settings**. You can use the MultiPa
     * 0: notification will not open after next update
 
 * extensions.aios.infotips
-  * enable informatively tooltips on toolbarbuttons provided by TGS
+  * enable informative tooltips on toolbar buttons provided by TGS
   * type: boolean, values:
     * true: enable informatively tooltips, use default tooltips (default)
     * false: disable informatively tooltips, don't use default tooltips
-    
+
 * extensions.aios.vbuttons
   * enable vertical aligned menu buttons on the TGS Toolbar (a change requires two browser restarts)
   * type: boolean, values:
@@ -29,7 +29,7 @@ The Good 'ol Sidebar includes a **few hidden settings**. You can use the MultiPa
     
 * extensions.aios.gen.switch.drag
   * automatically opening the sidebar when dragging web content on the switch, this feature doesn't respect the delay setting for the switch
-  * **_This is no longer hidden in v1.0.5_** and could be switched at the Options window, under General > Sidebar Switch > Behavior, the last option which below it also includes an option to configure the delay (for this feature only).
+  * **_This is no longer hidden in v1.0.5_** and could be changed at the Options window, under Sidebar Switch > Behavior. It also includes an option to configure the delay for this feature.
   * type: boolean, values:
     * true: open the sidebar when dragging web content on the switch (default)
     * false: don't open the sidebar when dragging web content on the switch
