@@ -1,4 +1,4 @@
-The Good 'ol Sidebar includes a **few hidden settings**. Please use the MultiPanel or the about:config dialog to change these preferences.
+The Good 'ol Sidebar includes a **few hidden settings**. You can use the MultiPanel or the about:config dialog to change these preferences.
 
 **You should only continue if you know what you are doing.**
 
