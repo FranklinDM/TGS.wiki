@@ -1,4 +1,4 @@
-Some customization hacks for the userChrome.css could be found here but you can instead use your favorite style manager such as Stylish for these. You'll get additional answers in the [support topic](https://forum.palemoon.org/viewtopic.php?f=46&t=16750).
+Some customization hacks for userChrome.css could be found here but you can instead use your favorite style manager like [Stylem](https://addons.palemoon.org/addon/stylem) for these. You'll get additional answers in the [support topic](https://forum.palemoon.org/viewtopic.php?f=46&t=16750).
 
 ## General
 ### How can I add/remove other buttons to/from the TGS toolbar?
