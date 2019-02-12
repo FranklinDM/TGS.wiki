@@ -1,7 +1,7 @@
 Please report bugs which are not listed here via the issue tracker. Thanks in advance! But please make sure that it's really a bug of TGS and post usable and meaningful information.
 
 ### Conflicts with other add-ons
-These conflicts will be fixed with v1.0.8 (still under development).
+These conflicts are fixed with v1.0.8 and above.
 > ### Tab Kit 2 (Tracked in [#56](https://github.com/FranklinDM/TGS/issues/56))
 > When using TGS in conjunction with [Tab Kit 2](http://addons.palemoon.org/addon/tabkit2/) and you want to place the sidebar on the right side of the browser, you have to configure it in all these extensions.
 > * TGS Options:
