@@ -35,11 +35,17 @@ The Good 'ol Sidebar includes a **few hidden settings**. You can use the MultiPa
     * false: don't open the sidebar when dragging web content on the switch
 
 * extensions.aios.dm.observer
-  * **_This is removed in v1.0.5 since we no longer use an observer to change the behavior of the downloads indicator_**
+  * **_This was removed in v1.0.5: We no longer use an observer to change the behavior of the downloads indicator_**
   * change downloads indicator's command to either open sidebar panel or downloads window
   * type: boolean, values:
     * true: when something is downloaded, the downloads indicator will open a popup instead of a sidebar/window
     * false: same behavior as the regular download button, will either open sidebar panel or downloads window on click (default)
+
+* extensions.aios.mp.homepage
+  * change the homepage of the MultiPanel
+  * type: string, values:
+    * URL: this URL will be opened when you click on the home button or if the `Remember Last Shown Content` is unchecked.
+    * blank: the home button will be removed and if the `Remember Last Show Content` is checked, `about:home` will be shown instead.
 
 ## Optimized layout
 * extensions.aios.bm.layoutall
