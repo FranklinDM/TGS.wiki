@@ -31,6 +31,7 @@
   * Remove dm.loadall preference
 * Minor: Several bug fixes to sidebar switch functionality
 * Minor: Remove support for Console² extension
+* Minor: Add Chinese/China (zh-CN) locale
 * Ignore: Cleanup styles
 * Ignore: Implement wrapper around preferences
 * Ignore: Remove redundant try-catch statements
