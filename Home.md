@@ -41,6 +41,6 @@ The following list shows you the default shortcut settings using the English loc
 * Ctrl+Shift+X - Open tab content in the sidebar
 
 ## Supported Languages
-[See the folders in this link to see supported languages](https://github.com/FranklinDM/TGS/tree/development/locale)
+[See the folders in this link to see a list of supported languages](https://github.com/FranklinDM/TGS/tree/development/src/locale)
 
 If you would like to translate The Good 'ol Sidebar to your language and join the list of translators, feel free to fork this project and create the necessary directories and files for your language and send a pull request. If your language is in the list of inactive ones, create an issue in the tracker and I'll try my best to re-add it to the list of available locales.
