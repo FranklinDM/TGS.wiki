@@ -4,13 +4,14 @@
 ***
 ## 1.0.8.2
 #### (02.16.2019)
-* There are no functional changes in this release
+* **There are no functional changes in this release**
 * Ignore: Update install manifest to use separate target application blocks
   * This is required to have the extension show up in the new Basilisk Add-ons Site.
 
 ***
 ## 1.0.8.1
 #### (02.12.2019)
+* **There are no functional changes in this release**
 * Minor: Add Chinese/China (zh-CN) locale
 
 ***
