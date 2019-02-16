@@ -2,8 +2,19 @@
 #### ([check development branch](https://github.com/FranklinDM/TGS/commits/development))
 
 ***
-## 1.0.8
+## 1.0.8.2
+#### (02.16.2019)
+* There are no functional changes in this release
+* Ignore: Update install manifest to use separate target application blocks
+  * This is required to have the extension show up in the new Basilisk Add-ons Site.
+
+***
 ## 1.0.8.1
+#### (02.12.2019)
+* Minor: Add Chinese/China (zh-CN) locale
+
+***
+## 1.0.8
 #### (02.12.2019)
 * ### **Add compatibility with Basilisk and possibly other XUL applications living on the Firefox GUID**
   * Fix dysfunctional page info (opening page info in tab can't be fixed due to async changes)
@@ -32,7 +43,6 @@
   * Remove dm.loadall preference
 * Minor: Several bug fixes to sidebar switch functionality
 * Minor: Remove support for Console² extension
-* Minor: Add Chinese/China (zh-CN) locale
 * Ignore: Cleanup styles
 * Ignore: Implement wrapper around preferences
 * Ignore: Remove redundant try-catch statements
