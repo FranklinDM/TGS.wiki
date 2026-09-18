@@ -2,7 +2,8 @@
 [commits against `master`](https://github.com/FranklinDM/TGS/compare/v1.1.0...master)
 
 ***
-## 1.1.0 (02.14.2020)
+## 1.1.0
+(02.14.2020)
 * Minor: Add support for Pale Moon 29
 * Minor: Use SVG for primary toolbar and sidebar panel icons
 * Minor: Update compact add-ons style for compatibility with custom themes
@@ -20,12 +21,14 @@
   * This is required to have the extension show up in the new Basilisk Add-ons Site.
 
 ***
-## 1.0.8.1 (02.12.2019)
+## 1.0.8.1
+(02.12.2019)
 * **There are no functional changes in this release**
 * Minor: Add Chinese/China (zh-CN) locale
 
 ***
-## 1.0.8 (02.12.2019)
+## 1.0.8
+(02.12.2019)
 * **Add compatibility with Basilisk and possibly other XUL applications living on the Firefox GUID**
   * Fix dysfunctional page info (opening page info in tab can't be fixed due to async changes)
   * Fix blurred icons in the TGS toolbar
@@ -59,7 +62,8 @@
 
 
 ***
-## 1.0.7 (08.06.2018)
+## 1.0.7
+(08.06.2018)
 * **This release is compatible with Pale Moon 28.**
 * Major: Wrap AiOS' functions into a module pattern
 * Major: Update the way we handle fullscreen switching
@@ -85,7 +89,8 @@
 * Ignore: Refactoring/changes under the hood
 
 ***
-## 1.0.6 (03.14.2018)
+## 1.0.6
+(03.14.2018)
 * Major: Revise invisible sidebar switch implementation
   * This...
     * uses a similar approach to what OmniSidebar does
@@ -114,11 +119,13 @@
 * Ignore: Refactoring/changes under the hood
 
 ***
-## 1.0.5.1 (12.10.2017)
+## 1.0.5.1
+(12.10.2017)
 * Minor: Small behavior change for invisible sidebar switch trigger
   * See [issue #27](https://github.com/FranklinDM/TGS/issues/27#issuecomment-350508656).
 ***
-## 1.0.5 (12.09.2017)
+## 1.0.5
+(12.09.2017)
 **After 2 months, there goes a big update :dark_sunglasses:**
 * Major: Resolve #31 - Add an option to not intercept panel calls from menu/shortcut
   * This option can be found at the General tab, under Behavior in the options window
@@ -180,7 +187,8 @@
 * Ignore: Fix 'aiosVersionDotless' is undefined
 * Ignore: Exporting TGS prefs now shows TGS instead of AiOS
 ***
-## 1.0.4 (10.01.2017)
+## 1.0.4
+(10.01.2017)
 * Minor: Fix #26 - Use lwtheme's background color in browser element
   * Use the lightweight theme's defined background color by default and set it as the background of the browser element: a workaround to the half cut background image.
   * There are some hidden preferences regarding this, check the hidden settings page of the wiki.
@@ -208,7 +216,8 @@
 * Ignore: Fix JS errors in add-ons panel
   * Remove undefined debug variable
 ***
-## 1.0.3 (09.23.2017)
+## 1.0.3
+(09.23.2017)
 * Minor: Fix #21 Missing tab bar close button when using TMP
   * Reverse a crude workaround applied in the past which hides .tab-closebutton in entirety instead of just hiding it when it appears inside the sidebar header, which causes the close button everywhere to be gone (ex. TMP).
 * Ignore: Add-on's update options' orientation set to vertical
@@ -218,18 +227,21 @@
   * Fixed context menu (back/forward/stop/reload buttons were broken in past versions)
   * However, inspect element is still broken. It is something that needs to be fixed browser-side.
 ***
-## 1.0.2 (08.30.2017)
+## 1.0.2
+(08.30.2017)
 * Fix #16 - Set appInfo to main browser window
   * This fixes selectors getting applied to where they're not even supposed to.
 * Fix #15 - When there's a new download, button opens a popup
 ***
-## 1.0.1 (08.24.2017)
+## 1.0.1
+(08.24.2017)
 * Fix #12: Use theme's icons for bookmarks and history buttons
 * Resolve #11: Change some links in about to point to our own
 * Disable other locales for the meantime since they're a pain to maintain (and we don't use any loc. platform atm)
 * Remove border from movable close button
 ***
-## 1.0.0 (08.23.2017)
+## 1.0.0
+(08.23.2017)
 * Initial release
   * Compatibility with Pale Moon
   * Development was reset to 736206f383f5fe8e8d04bc1b561c196345429eb6 and some commits afterwards were cherrypicked to this repository.
