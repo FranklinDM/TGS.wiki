@@ -1,5 +1,5 @@
-### dev-build
-#### ([check development branch](https://github.com/FranklinDM/TGS/commits/development))
+## dev-build
+[commits against `master`](https://github.com/FranklinDM/TGS/compare/v1.1.0...master)
 
 ***
 ## 1.1.0
